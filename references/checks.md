@@ -1,0 +1,8 @@
+# Independent scientific checks
+
+Apply only relevant sections. No external skills required.
+
+- Literature. Define scope, dates and inclusion rules. Search field indexes and primary publications as available. Deduplicate DOI, arXiv versions and publication aliases. Screen abstracts before reading decisive passages. Distinguish abstract-only hits, confirmed text and inference. For each key claim retain identifier, page/section/equation or local file and line, conditions and uncertainty. Verify citation identity and support separately. For novelty seek counterexamples through synonyms and citation chains. Limit negative conclusions to the search scope. Never stop a requested systematic review on an arbitrary paper cap.
+- Theory. Declare definitions, dimensions, domains, signs, flavor indices, normalizations and approximations. Derive the key step. Check units and a limit or independent example. Match conventions before comparing results. For high-impact claims seek independent falsification. Label unresolved assumptions.
+- Data and code. Record input provenance, version, units, selection, uncertainty, reproducible command and tolerances. Check boundary cases against an independent calculation or reference. Separate benchmarks, projections, fits and observed exclusions. Require response, nuisance assumptions and statistical construction before interpreting an exclusion. Never read precision beyond plot resolution.
+- Writing. Preserve numerical values, citations and strength of evidence. Report unsupported assertions and distinguish corrections from stylistic edits. Do not submit, publish or transmit private project data.

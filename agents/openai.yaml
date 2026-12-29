@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Model Router"
+  short_description: "Route scientific tasks by cost and evidence needs"
+  default_prompt: "Use $research-model-router to select and verify a research workflow."
+policy:
+  allow_implicit_invocation: true
